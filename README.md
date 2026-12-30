@@ -14,7 +14,7 @@ Watch the banks for the tipping outhouse and follow the channel past the River G
 
 1️⃣ Follow this link on your computer.
 
-https://github.com/JonathanIYT/Jim-Owen-s-Float-Trip-v1.1.3
+https://github.com/JonathanIYT/Jim-Owen-s-Float-Trip-v1.5.0
 
 2️⃣ Click the green Code button toward the middle-right of the screen, above the file list.
 
