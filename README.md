@@ -30,7 +30,6 @@ https://github.com/JonathanIYT/Jim-Owen-s-Float-Trip-v1.5.0
 
 💻 Computer recommended. No installation required.
 
-[Download v1.5.0 as a single file · HTML](https://github.com/JonathanIYT/Jim-Owen-s-Float-Trip-v1.1.3/releases/download/float-trip-archive/Jim-Owens-Float-Trip-v1.5.0.html)
 
 ## What changed in v1.5.0
 
